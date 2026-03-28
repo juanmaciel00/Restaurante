@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Le Duo • Cardápio</title>
+
+  <link rel="stylesheet" href="./css/cardapio.css">
+</head>
+<body>
+
+  <!-- Navegação-->
+  <header class="topbar">
+    <img src="img/logoleduo.png" alt="Logo Le Duo" class="logo">
+
+    <button class="hamburger" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
+    <nav class="menu" aria-label="Navegação principal">
+      <a href="index.html">Home</a>
+      <a href="cardapio.html">Cardápio</a>
+      <a href="contato.html">Contato</a>
+      <a href="sobre.html">Sobre Nós</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="secao-cardapio">
+      <h1>Cardápio</h1>
+
+      <div class="filtros-cardapio">
+        <button class="filtro-cardapio ativo" data-categoria="principais">
+          Pratos principais
+        </button>
+        <button class="filtro-cardapio" data-categoria="sobremesas">
+          Sobremesas
+        </button>
+        <button class="filtro-cardapio" data-categoria="bebidas">
+          Bebidas
+        </button>
+      </div>
+    </section>
+
+    <section class="cardapio">
+      <!-- PRATOS PRINCIPAIS -->
+      <div class="prato" data-id="Prato-1" data-categoria="principais">
+        <img src="./img/prato1.jpg" alt="Peixe do Dia / Mix de Legumes / Quinoa">
+        <h3>Peixe do Dia / Mix de Legumes / Quinoa</h3>
+      </div>
+
+      <div class="prato" data-id="Prato-2" data-categoria="principais">
+        <img src="./img/prato2.jpg" alt="Espaguete Carbonara">
+        <h3>Espaguete Carbonara</h3>
+      </div>
+
+      <div class="prato" data-id="Prato-3" data-categoria="principais">
+        <img src="./img/prato3.jpg" alt="Costela Prensada">
+        <h3>Costela Prensada</h3>
+      </div>
+
+      <div class="prato" data-id="Prato-4" data-categoria="principais">
+        <img src="./img/prato4.jpg" alt="Lasanha Mil Folhas de Costela">
+        <h3>Lasanha Mil Folhas de Costela</h3>
+      </div>
+
+      <div class="prato" data-id="Prato-5" data-categoria="principais">
+        <img src="./img/prato5.jpg" alt="Fetuccine Al Limone Com Camarão">
+        <h3>Fetuccine Al Limone Com Camarão</h3>
+      </div>
+
+      <div class="prato" data-id="Prato-6" data-categoria="principais">
+        <img src="./img/prato6.jpg" alt="Peixe Caiçara">
+        <h3>Peixe Caiçara</h3>
+      </div>
+
+      <div class="prato" data-id="Prato-7" data-categoria="principais">
+        <img src="./img/prato7.jpg" alt="Carne de Porco">
+        <h3>Carne de Porco</h3>
+      </div>
+
+      <div class="prato" data-id="Prato-8" data-categoria="principais">
+        <img src="./img/prato8.jpg" alt="Berinjela Com Missô">
+        <h3>Berinjela Com Missô</h3>
+      </div>
+
+      <!-- SOBREMESAS -->
+      <div class="prato" data-id="Sobremesa-1" data-categoria="sobremesas">
+        <img src="./img/sobremesa1.jpg" alt="Cheesecake de frutas vermelhas">
+        <h3>Cheesecake de frutas vermelhas</h3>
+      </div>
+
+      <div class="prato" data-id="Sobremesa-2" data-categoria="sobremesas">
+        <img src="./img/sobremesa2.jpg" alt="Mousse de Chocolate">
+        <h3>Choux Cream</h3>
+      </div>
+
+      <div class="prato" data-id="Sobremesa-3" data-categoria="sobremesas">
+        <img src="./img/sobremesa3.jpg" alt="Tiramisu Clássico">
+        <h3>Tiramisu Clássico</h3>
+      </div>
+
+      <div class="prato" data-id="Sobremesa-4" data-categoria="sobremesas">
+        <img src="./img/sobremesa4.jpg" alt="Petit Gâteau">
+        <h3>Petit Gâteau</h3>
+      </div>
+
+      <!-- BEBIDAS -->
+      <div class="prato" data-id="Bebida-1" data-categoria="bebidas">
+        <img src="./img/bebida1.jpg" alt="Taça de Vinho Tinto">
+        <h3>Vinho Tinto</h3>
+      </div>
+
+      <div class="prato" data-id="Bebida-2" data-categoria="bebidas">
+        <img src="./img/bebida2.jpg" alt="Limonada de Hibisco">
+        <h3>Limonada de Hibisco</h3>
+      </div>
+
+      <div class="prato" data-id="Bebida-3" data-categoria="bebidas">
+        <img src="./img/bebida3.jpg" alt="Smoothie de Frutas Vermelhas">
+        <h3>Smoothie de Frutas Vermelhas</h3>
+      </div>
+
+      <div class="prato" data-id="Bebida-4" data-categoria="bebidas">
+        <img src="./img/bebida4.jpg" alt="Suco Natural">
+        <h3>Suco Natural</h3>
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <script src="./javascript/cardapio.js"></script>
+</body>
+</html>

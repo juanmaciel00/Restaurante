@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Le Duo • Cadastro</title>
+  <link rel="stylesheet" href="./css/cadastro.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <img src="img/logoleduo.png" alt="Logo Le Duo" class="logo">
+
+    <button class="hamburger" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
+    <nav class="menu" aria-label="Navegação principal">
+      <a href="index.html">Home</a>
+      <a href="cardapio.html">Cardápio</a>
+      <a href="contato.html">Contato</a>
+      <a href="sobre.html">Sobre Nós</a>
+    </nav>
+  </header>
+
+  
+  <main class="auth-container">
+    
+    <!-- Card do formulário de cadastro -->
+    <section class="auth-card">
+      <h1>Cadastro</h1>
+      <p class="auth-subtitulo">
+        Crie sua conta para fazer pedidos no Le Duo.
+      </p>
+
+      <!-- Formulário de cadastro -->
+      <form id="form-cadastro" class="auth-form">
+        <div class="campo-form">
+          <label for="cad-nome">Nome completo</label>
+          <input type="text" id="cad-nome" name="nome" required placeholder="Seu nome">
+        </div>
+
+        <div class="campo-form">
+          <label for="cad-email">E-mail</label>
+          <input type="email" id="cad-email" name="email" required placeholder="seuemail@exemplo.com">
+        </div>
+
+        <div class="campo-form">
+          <label for="cad-telefone">Telefone (opcional)</label>
+          <input type="tel" id="cad-telefone" name="telefone" placeholder="(00) 00000-0000">
+        </div>
+
+        <div class="campo-form">
+          <label for="cad-senha">Senha</label>
+          <input type="password" id="cad-senha" name="senha" required placeholder="Crie uma senha">
+        </div>
+
+        <div class="campo-form">
+          <label for="cad-senha2">Confirmar senha</label>
+          <input type="password" id="cad-senha2" name="senha2" required placeholder="Repita a senha">
+        </div>
+
+        <button type="submit" class="btn-auth">
+          Criar conta
+        </button>
+
+        <!-- Área para mensagens de erro/aviso -->
+        <p id="cadastro-mensagem" class="auth-mensagem"></p>
+      </form>
+
+      <p class="auth-link">
+        Já tem conta?
+        <a href="login.html">Entrar</a>
+      </p>
+    </section>
+
+  </main>
+
+  <script src="./javascript/cadastro.js"></script>
+</body>
+</html>

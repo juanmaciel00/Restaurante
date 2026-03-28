@@ -1,0 +1,201 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root{
+  /* Cores padrão do site Le Duo */
+  --creme:#FAF7F2;
+  --azul:#326295;
+  --terracota:#D97A4A;
+  --grafite:#2C2C2C;
+  --cinza:#8B8B8B;
+  --verde:#5E8C61;
+
+  --shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+/* Reset simples */
+*{
+  box-sizing:border-box;
+}
+
+/* Estilos gerais da página de cadastro */
+body{
+  margin:0;
+  background:var(--creme);
+  color:var(--grafite);
+  font:400 16px/1.6 'Poppins', sans-serif;
+}
+
+/* Títulos dessa tela */
+h1,h2,h3{
+  font-family: 'Poppins', sans-serif;
+  letter-spacing:.5px;
+  color:var(--azul);
+}
+
+/* ========== BARRA SUPERIOR ========== */
+
+.topbar{
+  position:sticky;
+  top:0;
+  z-index:20;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:14px 6vw;
+  background:var(--azul);
+  border-bottom:1px solid rgba(0,0,0,.06);
+}
+
+.logo{
+  height:48px;
+  width:auto;
+}
+
+.menu{
+  display:flex;
+  gap:22px;
+}
+
+.menu a{
+  color:var(--creme);
+  text-decoration:none;
+  font-weight:500;
+}
+
+.menu a:hover{
+  color:var(--terracota);
+}
+
+.hamburger{
+  display:none;
+  background:transparent;
+  border:0;
+  font-size:22px;
+  color:var(--creme);
+  cursor:pointer;
+}
+
+/* ========== ÁREA CENTRAL DA PÁGINA ========== */
+
+/* container geral do conteúdo de cadastro */
+.auth-container{
+  min-height:calc(100vh - 80px);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:40px 6vw;
+}
+
+/* card onde o formulário fica */
+.auth-card{
+  width:100%;
+  max-width:480px;
+  background:#fff;
+  border-radius:18px;
+  padding:28px 24px 24px;
+  box-shadow:var(--shadow);
+}
+
+.auth-subtitulo{
+  margin-top:6px;
+  margin-bottom:20px;
+  color:var(--cinza);
+  font-size:0.95rem;
+}
+
+.auth-form{
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+}
+
+/* bloco que reúne label + input */
+.campo-form{
+  display:flex;
+  flex-direction:column;
+  gap:4px;
+}
+
+.campo-form label{
+  font-size:0.9rem;
+  font-weight:500;
+  color:var(--grafite);
+}
+
+.campo-form input{
+  border:1px solid #ddd;
+  border-radius:999px;
+  padding:10px 14px;
+  font-size:0.95rem;
+  outline:none;
+  background:#fafafa;
+  transition:border .15s ease, box-shadow .15s ease, background .15s ease;
+}
+
+.campo-form input:focus{
+  border-color:var(--azul);
+  background:#fff;
+  box-shadow:0 0 0 2px rgba(50,98,149,0.15);
+}
+
+/* botão "Criar conta" */
+.btn-auth{
+  margin-top:8px;
+  border:none;
+  padding:11px 18px;
+  border-radius:999px;
+  background:var(--azul);
+  color:var(--creme);
+  font-size:1rem;
+  font-weight:600;
+  cursor:pointer;
+  box-shadow:0 8px 18px rgba(0,0,0,0.12);
+  transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
+}
+
+.btn-auth:hover{
+  background:#284a72;
+  transform:translateY(-2px);
+  box-shadow:0 10px 24px rgba(0,0,0,0.16);
+}
+
+.btn-auth:active{
+  transform:translateY(0);
+  box-shadow:0 5px 12px rgba(0,0,0,0.12);
+}
+
+/* mensagem de validação/erro  */
+.auth-mensagem{
+  margin-top:8px;
+  font-size:0.9rem;
+  color:var(--terracota);
+}
+
+/* link para ir para o login */
+.auth-link{
+  margin-top:16px;
+  font-size:0.9rem;
+  text-align:center;
+  color:var(--cinza);
+}
+
+.auth-link a{
+  color:var(--azul);
+  font-weight:600;
+  text-decoration:none;
+}
+
+.auth-link a:hover{
+  text-decoration:underline;
+}
+
+
+@media (max-width:768px){
+  .auth-card{
+    padding:24px 18px 20px;
+  }
+
+  .topbar{
+    padding:10px 4vw;
+  }
+}

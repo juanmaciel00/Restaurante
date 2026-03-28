@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+:root{
+  --creme:#FAF7F2;
+  --azul:#326295;
+  --terracota:#D97A4A;
+  --grafite:#2C2C2C;
+  --cinza:#8B8B8B;
+  --verde:#5E8C61;
+
+  --shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  background:var(--creme);
+  color:var(--grafite);
+  font:400 16px/1.6 'Poppins', sans-serif, -apple-system, sans-serif;
+}
+
+/* Títulos */
+h1,h2,h3{
+  font-family:'Poppins', sans-serif;
+  letter-spacing:.5px;
+  color:var(--azul);
+}
+
+/* Topbar reaproveitada */
+.topbar{
+  position:sticky;
+  top:0;
+  z-index:20;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:14px 6vw;
+  background:var(--azul);
+  border-bottom:1px solid rgba(0,0,0,.06);
+}
+
+.logo{
+  height:48px;
+  width:auto;
+}
+
+.menu{
+  display:flex;
+  gap:22px;
+}
+
+.menu a{
+  color:var(--creme);
+  text-decoration:none;
+  font-weight:500;
+}
+
+.menu a:hover{
+  color:var(--terracota);
+}
+
+.hamburger{
+  display:none;
+  background:transparent;
+  border:0;
+  font-size:22px;
+  color:var(--creme);
+  cursor:pointer;
+}
+
+/* Container geral da página de pedido */
+.container-pedido{
+  max-width:1100px;
+  margin:0 auto;
+  padding:40px 6vw 60px;
+}
+
+/* Layout da área de detalhes do produto */
+.produto-detalhe{
+  display:flex;
+  gap:32px;
+  align-items:flex-start;
+  background:#fff;
+  border-radius:18px;
+  padding:24px;
+  box-shadow:var(--shadow);
+}
+
+/* Imagem maior do produto */
+.produto-imagem img{
+  width:360px;
+  max-width:100%;
+  height:360px;
+  object-fit:cover;
+  border-radius:16px;
+}
+
+/* Bloco de informações */
+.produto-info{
+  flex:1;
+}
+
+/* Descrição do prato */
+.produto-descricao{
+  margin-top:12px;
+  margin-bottom:16px;
+  color:var(--cinza);
+}
+
+/* Preço do prato */
+.produto-preco{
+  font-size:1.25rem;
+  font-weight:600;
+  color:var(--verde);
+  margin-bottom:20px;
+}
+
+/* Botão de fazer pedido */
+.btn-pedido{
+  border:none;
+  padding:12px 24px;
+  border-radius:999px;
+  background:var(--azul);
+  color:var(--creme);
+  font-size:1rem;
+  font-weight:600;
+  cursor:pointer;
+  box-shadow:0 8px 18px rgba(0,0,0,0.12);
+  transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
+}
+
+.btn-pedido:hover{
+  background:#284a72; /* variação do azul */
+  transform:translateY(-2px);
+  box-shadow:0 10px 24px rgba(0,0,0,0.16);
+}
+
+.btn-pedido:active{
+  transform:translateY(0);
+  box-shadow:0 5px 12px rgba(0,0,0,0.12);
+}
+
+/* Mensagens de feedback (erro, login, etc) */
+.produto-mensagem{
+  margin-top:12px;
+  font-size:0.9rem;
+  color:var(--terracota);
+}
+
+/* Responsividade básica */
+@media (max-width:768px){
+  .produto-detalhe{
+    flex-direction:column;
+    padding:18px;
+  }
+
+  .produto-imagem img{
+    width:100%;
+    height:auto;
+  }
+}

@@ -1,0 +1,204 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root{
+  /* Paleta de cores principal do Le Duo */
+  --creme:#FAF7F2;
+  --azul:#326295;
+  --terracota:#D97A4A;
+  --grafite:#2C2C2C;
+  --cinza:#8B8B8B;
+  --verde:#5E8C61;
+
+  --shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+html { scroll-behavior: smooth; }
+
+*{
+  box-sizing: border-box;
+}
+
+/* Estilização geral */
+body{
+  margin:0;
+  background:var(--creme);
+  color:var(--grafite);
+  font:400 16px/1.6 'Poppins', sans-serif;
+}
+
+/* Títulos gerais */
+h1,h2,h3{
+  font-family: 'Poppins', sans-serif;
+  letter-spacing:.5px;
+  color:var(--azul);
+}
+
+.topbar{
+  position:sticky;
+  top:0;
+  z-index:20;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:14px 6vw;
+  background:var(--azul);           
+  border-bottom:1px solid rgba(0,0,0,.06);
+}
+
+.logo{
+  height:48px;
+  width:auto;
+}
+
+/* Navegação principal */
+.menu{
+  display:flex;
+  gap:22px;
+}
+
+.menu a{
+  color:var(--creme);
+  text-decoration:none;
+  font-weight:500;
+}
+
+.menu a:hover{
+  color:var(--terracota);
+}
+
+/* Botão de menu hambúrguer (será usado no responsivo) */
+.hamburger{
+  display:none;
+  background:transparent;
+  border:0;
+  font-size:22px;
+  color:var(--creme);
+  cursor:pointer;
+}
+
+/* Conteúdo principal da página */
+main{
+  max-width:1200px;
+  margin:0 auto;
+  padding:40px 6vw 60px;
+}
+
+/* Seção título + filtros do cardápio */
+.secao-cardapio{
+  text-align:center;
+  margin-bottom:24px;
+}
+
+.secao-cardapio h1{
+  margin-bottom:16px;
+  font-size:2rem;
+}
+
+/* Container dos botões de filtro (abas) */
+.filtros-cardapio{
+  display:inline-flex;
+  gap:10px;
+  padding:8px;
+  background:#fff;
+  border-radius:999px;
+  box-shadow:var(--shadow);
+}
+
+/* Botões individuais de filtro */
+.filtro-cardapio{
+  border:none;
+  background:transparent;
+  padding:8px 18px;
+  border-radius:999px;
+  font-size:0.95rem;
+  cursor:pointer;
+  color:var(--grafite);
+  font-weight:500;
+  transition:
+    background .2s ease,
+    color .2s ease,
+    transform .1s ease,
+    box-shadow .2s ease;
+}
+
+/* Hover dos botões de filtro */
+.filtro-cardapio:hover{
+  transform:translateY(-1px);
+  box-shadow:0 4px 10px rgba(0,0,0,.08);
+}
+
+/* Botão ativo (categoria selecionada) */
+.filtro-cardapio.ativo{
+  background:var(--azul);
+  color:var(--creme);
+}
+
+/* Grid do cardápio: organiza os pratos lado a lado */
+.cardapio{
+  /* container geral onde estão organizados os pratos */
+  display:flex;
+  justify-content:center; /* centraliza no meio da tela */
+  gap:20px;               /* espaçamento entre eles */
+  flex-wrap:wrap;         /* quebra linha se a tela for pequena */
+  padding:20px 0;
+}
+
+/* Card individual de prato/bebida/sobremesa */
+.prato{
+  /* estilização dos containers dos pratos */
+  background:#fff;
+  border:1px solid #ddd;
+  border-radius:10px;
+  padding:12px;
+  width:300px;            /* largura dos blocos */
+  text-align:center;
+  box-shadow:0 5px 10px rgba(0,0,0,0.05);
+  transition:
+    transform .2s ease,
+    box-shadow .2s ease,
+    opacity .2s ease;
+  opacity:1;
+  cursor: pointer;
+}
+
+/* Efeito hover nos cards */
+.prato:hover{
+  transform:translateY(-4px);
+  box-shadow:0 10px 18px rgba(0,0,0,0.08);
+}
+
+/* Imagens dentro dos cards */
+.prato img{
+  width:100%;
+  height:300px;
+  object-fit:cover; /* mantém proporção sem distorcer */
+  border-radius:8px;
+}
+
+.prato h3{
+  margin-top:10px;
+  font-size:1rem;
+  color:#333;
+}
+
+/* Classe pra esconder pratos via JS */
+.prato.oculto{
+  display:none;
+}
+
+/* Responsividade */
+@media (max-width:768px){
+  .filtros-cardapio{
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+
+  .cardapio{
+    padding-inline:0;
+  }
+
+  .topbar{
+    padding:10px 4vw;
+  }
+}
+

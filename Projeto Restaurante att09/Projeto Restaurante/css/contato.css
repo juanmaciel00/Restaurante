@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root{
+  --creme:#FAF7F2; --azul:#326295; --terracota:#D97A4A;
+  --grafite:#2C2C2C; --cinza:#8B8B8B; --verde:#5E8C61;
+  --shadow:0 10px 25px rgba(0,0,0,.08);
+  
+}
+
+html { scroll-behavior: smooth; }
+*{ box-sizing: border-box; }
+body{
+  margin:0; background:var(--creme); color:var(--grafite);
+  font:400 16px/1.6 'Poppins', sans-serif, -apple-system, sans-serif;
+}
+
+h1,h2,h3{
+  font-family:'Poppins', sans-serif; letter-spacing:.5px; color:var(--azul);
+}
+
+.brand {
+  font-family: 'Poppins', sans-serif; letter-spacing:.5px; color:var(--creme);
+}
+
+/* Topbar */
+.topbar{
+  position:sticky; top:0; z-index:20;
+  display:flex; align-items:center; justify-content:space-between;
+  padding:14px 6vw; background:var(--azul);
+  border-bottom:1px solid rgba(0,0,0,.06);
+}
+
+.logo{ height: 48px; width: auto;}
+.menu{ display:flex; gap:22px; }
+.menu a{ color:var(--creme); text-decoration:none; font-weight:500; }
+.menu a:hover{ color:var(--terracota); }
+.hamburger{ display:none; background:transparent; border:0; font-size:22px; color:var(--creme); cursor:pointer; }
+
+
+
+body{
+     font-family:'Playfair Display', serif; 
+}
+
+/* ------- TEXTO FALE CONOSCO ------- */
+h1 {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-top: 40px;
+    color: #ff7b00;
+}
+
+p {
+    max-width: 800px;
+    margin: 10px auto 25px auto;
+    font-size: 1.1rem;
+    line-height: 1.7rem;
+    color: black;
+    text-align: center;
+}
+
+
+/* ------- SEÇÃO DE CONTATO ------- */
+main {
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+}
+
+
+
+/* MENU */
+.menu {
+    display: flex;
+    gap:20px;
+    flex-wrap: nowrap; /* impede quebra, já que agora há espaço */
+}
+
+/* LINKS DO MENU */
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    white-space: nowrap; /* impede quebras e mantém o texto visível */
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #ff7b00;
+}
+
+.hamburger {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 2rem;
+}
+.contato {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    color: #fff;
+    background: #326295;
+    border-radius: 10px;
+}
+
+.contato h1 {
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.subtitulo {
+    text-align: center;
+    color: #d1d1d1;
+    margin-bottom: 20px;
+}
+
+.form-contato .campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.campo label {
+    margin-bottom: 5px;
+}
+
+.campo input,
+.campo textarea {
+    padding: 12px;
+    background: #fff;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+}
+
+.campo textarea {
+    height: 120px;
+    resize: none;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #ff7b00;
+    border: none;
+    color: #fff;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #e56f00;
+}

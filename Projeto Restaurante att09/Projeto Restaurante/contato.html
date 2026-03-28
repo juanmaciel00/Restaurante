@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurante</title>
+    <link rel="stylesheet" href="./css/contato.css" />
+  </head>
+  <body>
+    <!-- Navegação -->
+  <header class="topbar">
+  <img src="img/logoleduo.png" alt="Logo Le Duo" class="logo">
+
+  <button class="hamburger" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
+  <nav class="menu" aria-label="Navegação principal">
+    <a href="index.html">Home</a>
+    <a href="cardapio.html">Cardápio</a>
+    <a href="contato.html">Contato</a>
+    <a href="sobre.html">Sobre Nós</a>
+  </nav>
+</header>
+
+    <h1>Fale Conosco!</h1>
+    <p>
+      Estamos aqui para ajudar você!
+      <br />
+      Se tiver dúvidas, sugestões, elogios ou quiser apenas bater um papo, basta
+      nos enviar uma mensagem. Nossa equipe terá o maior prazer em responder o
+      mais rápido possível.
+      <br />
+      Preencha o formulário ao lado e conte com a gente!
+    </p>
+    <main>
+      <section class="contato">
+        <h1>Entre em Contato</h1>
+        <p class="subtitulo">
+          Preencha o formulário e retornaremos o mais rápido possível.
+        </p>
+
+        <form class="form-contato">
+          <div class="campo">
+            <label>Nome</label>
+            <input type="text" placeholder="Seu nome completo" required />
+          </div>
+
+          <div class="campo">
+            <label>Email</label>
+            <input type="email" placeholder="seuemail@email.com" required />
+          </div>
+
+          <div class="campo">
+            <label>Mensagem</label>
+            <textarea placeholder="Escreva sua mensagem..." required></textarea>
+          </div>
+
+          <button class="btn">Enviar</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="./javascript/contato.js"></script>
+  </body>
+</html>

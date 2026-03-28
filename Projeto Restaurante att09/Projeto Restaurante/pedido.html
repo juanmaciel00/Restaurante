@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Le Duo • Pedido</title>
+  <link rel="stylesheet" href="./css/pedido.css">
+</head>
+<body>
+
+  <!-- Navegação -->
+  <header class="topbar">
+    <img src="img/logoleduo.png" alt="Logo Le Duo" class="logo">
+
+    <button class="hamburger" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
+    <nav class="menu" aria-label="Navegação principal">
+      <a href="index.html">Home</a>
+      <a href="cardapio.html">Cardápio</a>
+      <a href="contato.html">Contato</a>
+      <a href="sobre.html">Sobre Nós</a>
+    </nav>
+  </header>
+
+  <main class="container-pedido">
+
+    <section class="produto-detalhe">
+      <!-- imagem do item escolhido -->
+      <div class="produto-imagem">
+        <img id="produto-imagem" src="" alt="">
+      </div>
+
+      <!-- texto e ação -->
+      <div class="produto-info">
+        <h1 id="produto-nome">Carregando...</h1>
+        <p id="produto-descricao" class="produto-descricao">
+          <!-- descrição do prato vai aqui -->
+        </p>
+        <p id="produto-preco" class="produto-preco">
+          <!-- preço do prato vai aqui -->
+        </p>
+
+        <button id="btn-pedido" class="btn-pedido">
+          Fazer pedido
+        </button>
+
+        <!-- área para mensagens (ex: prato não encontrado, alerta de login etc) -->
+        <p id="produto-mensagem" class="produto-mensagem"></p>
+      </div>
+    </section>
+
+  </main>
+
+  
+  <script src="./javascript/pedido.js"></script>
+</body>
+</html>
